@@ -7,6 +7,8 @@ The main goal of the project is to show how unsupervised learning can group simi
 This project was a great way to understand how clustering works algorithmically, not just conceptually.
 
 ---
+![Homepage Screenshot](./ss/fish.png)
+![Homepage Screenshot](./ss/graph.png)
 
 ## What this project is
 
